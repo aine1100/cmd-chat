@@ -15,3 +15,5 @@ dist
 true.txt
 secured_console_chat.egg-info
 .pytest_cache/
+config.bat
+node_modules
